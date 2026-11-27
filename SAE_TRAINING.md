@@ -27,7 +27,7 @@ The corpus supplies contexts. The frozen model supplies the numerical targets. N
 For one normalized vector $x$, compute
 
 $$
-z=\operatorname{ReLU}(W_e x+b_e),\qquad
+z=\mathrm{ReLU}(W_e x+b_e),\qquad
 \hat x=b_d+W_d z=b_d+\sum_{i=1}^F z_i w_i,
 $$
 
