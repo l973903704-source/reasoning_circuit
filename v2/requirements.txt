@@ -1,0 +1,5 @@
+# Python 3.10+；优先使用集群 ai_study 中现有的 CUDA 版 PyTorch。
+torch>=2.6,<3
+transformers==4.46.3
+tokenizers>=0.20,<0.21
+safetensors>=0.4.1

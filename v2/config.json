@@ -1,0 +1,19 @@
+{
+  "teacher": "Qwen/Qwen2.5-3B-Instruct",
+  "target": "Qwen/Qwen2.5-1.5B-Instruct",
+  "teacher_revision": "main",
+  "target_revision": "main",
+  "seed": 42,
+  "layers": [7, 14, 21],
+  "features": 2048,
+  "k": 32,
+  "batch_size": 8,
+  "token_budget": 250000,
+  "learning_rate": 0.0003,
+  "positions": ["answer", "operand"],
+  "candidates_per_position": 3,
+  "controls_per_candidate": 3,
+  "frequency_tolerance": 0.05,
+  "amplitude_relative_tolerance": 0.5,
+  "self_fill_atol": 0.0001
+}
