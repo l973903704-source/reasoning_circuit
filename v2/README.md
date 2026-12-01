@@ -24,3 +24,6 @@ sbatch submit_01_generate.sh
 此后在前一作业成功结束后按表中顺序提交下一阶段。各阶段应使用同一个 `CLT_RUN` 运行名。
 
 绘图代码位于 `plotting/plot_results.py`。如需从自己的运行报告重画，将该脚本放入对应的 `output/<run_id>/figures/` 目录后执行。绘图需要 NumPy、Matplotlib 和中文字体。
+
+
+这个结果怎么感觉怪怪的？？？
