@@ -1,0 +1,8 @@
+# 集群 Python 3.10+。使用与节点驱动匹配的 CUDA PyTorch；已满足版本的包可直接复用。
+torch>=2.6,<3
+transformers==4.53.3
+huggingface_hub>=0.30,<1.0
+tokenizers>=0.21,<0.22
+safetensors>=0.4.3
+numpy>=1.24,<3
+matplotlib>=3.7,<4

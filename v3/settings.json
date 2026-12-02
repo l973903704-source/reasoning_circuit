@@ -1,0 +1,36 @@
+{
+  "seed": 42,
+  "extra_samples_by_qid": {},
+  "model_id": "Qwen/Qwen3-1.7B",
+  "revision": "main",
+  "generation": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0,
+    "max_new_tokens": 2048,
+    "samples_per_question": 4
+  },
+  "clt": {
+    "layers": [
+      7,
+      14,
+      21
+    ],
+    "features": 2048,
+    "k": 32,
+    "token_budget": 250000,
+    "positions_per_trajectory": 256,
+    "batch_size": 256,
+    "learning_rate": 0.0003,
+    "first_error_radius": 3,
+    "checkpoint_interval": 50
+  },
+  "judge": {
+    "base_url": "https://api.deepseek.com",
+    "workers": 4,
+    "max_tokens": 8192,
+    "timeout_seconds": 240,
+    "retries": 5
+  }
+}
