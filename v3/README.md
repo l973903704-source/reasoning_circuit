@@ -70,3 +70,5 @@ bash submit_pipeline.sh qwen3_1p7b_selfcot_poly_v3_01 review explore
 | 留出组上的效应有多大？ | `results/实验结果图解.md`、`results/free_effects.json`、`results/per_group.jsonl` 和 `results/figures/` |
 
 正确率按最终回答区内的完整带符号整数统计。无法对齐、提前披露、缺少可比对照、单 token 答案不足等情况均有覆盖记录。盲评将直接报答案但没有写出下一步运算的续写标为不可观察，并保留在主分析分母中；配对和判分由 DeepSeek 自动完成，可凭原文复查。
+
+第二次尝试也是无语子了，6.2astura你写的什么玩意
