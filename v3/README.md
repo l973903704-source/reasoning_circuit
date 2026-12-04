@@ -1,6 +1,9 @@
 # 哈哈哈哈
 
-在学校 Linux 集群的 `v3` 目录提交。实验从 1,000 道新题开始，模型独立生成自然 CoT。DeepSeek 核验同题正误轨迹并盲判续写。主实验 B 观察正确受体下一步采用供体指定错误的概率差，辅助实验 A 测固定后文下的答案偏好。
+在集群的 `v3` 目录提交。实验从 1,000 道新题开始，模型独立生成自然 CoT。DeepSeek 核验同题正误轨迹并盲判续写。主实验 B 观察正确受体下一步采用供体指定错误的概率差，辅助实验 A 测固定后文下的答案偏好。
+
+
+
 
 ## 准备环境和 API
 
@@ -71,4 +74,9 @@ bash submit_pipeline.sh qwen3_1p7b_selfcot_poly_v3_01 review explore
 
 正确率按最终回答区内的完整带符号整数统计。无法对齐、提前披露、缺少可比对照、单 token 答案不足等情况均有覆盖记录。盲评将直接报答案但没有写出下一步运算的续写标为不可观察，并保留在主分析分母中；配对和判分由 DeepSeek 自动完成，可凭原文复查。
 
+
+
 第二次尝试也是无语子了，6.2astra你写的什么玩意
+https://transformer-circuits.pub/2024/crosscoders/index.html
+https://transformer-circuits.pub/2025/attribution-graphs/methods.html
+再思考一下
