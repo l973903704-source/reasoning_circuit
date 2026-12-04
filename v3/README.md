@@ -77,6 +77,8 @@ bash submit_pipeline.sh qwen3_1p7b_selfcot_poly_v3_01 review explore
 
 
 第二次尝试也是无语子了，6.2astra你写的什么玩意
+
+
 https://transformer-circuits.pub/2024/crosscoders/index.html
 https://transformer-circuits.pub/2025/attribution-graphs/methods.html
 再思考一下
