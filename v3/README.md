@@ -1,4 +1,4 @@
-# 哈哈哈哈
+#
 
 在集群的 `v3` 目录提交。实验从 1,000 道新题开始，模型独立生成自然 CoT。DeepSeek 核验同题正误轨迹并盲判续写。主实验 B 观察正确受体下一步采用供体指定错误的概率差，辅助实验 A 测固定后文下的答案偏好。
 
@@ -80,5 +80,8 @@ bash submit_pipeline.sh qwen3_1p7b_selfcot_poly_v3_01 review explore
 
 
 https://transformer-circuits.pub/2024/crosscoders/index.html
+
 https://transformer-circuits.pub/2025/attribution-graphs/methods.html
 再思考一下
+
+let's think about the features
