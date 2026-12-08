@@ -82,6 +82,10 @@ bash submit_pipeline.sh qwen3_1p7b_selfcot_poly_v3_01 review explore
 https://transformer-circuits.pub/2024/crosscoders/index.html
 
 https://transformer-circuits.pub/2025/attribution-graphs/methods.html
-再思考一下
+再思考一下features
 
-let's think about the features
+
+
+https://transformer-circuits.pub/2021/framework/index.html#analyzing-a-two-layer-model
+
+https://already-clean.goodfire.com/
