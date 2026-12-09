@@ -89,3 +89,5 @@ https://transformer-circuits.pub/2025/attribution-graphs/methods.html
 https://transformer-circuits.pub/2021/framework/index.html#analyzing-a-two-layer-model
 
 https://already-clean.goodfire.com/
+
+现在来想一个新的实验方案，先看看其他人的方法，比如上面那个随笔里面，怎么发现一个neuron会在有“pr”的时候激活，这里用的方法是什么。每个神经元其实似乎集合的东西都有一定的共性（怎么发现的，怎么证明的）。那么features还存在吗？还是说与神经元是看问题的两个不同角度？？？
