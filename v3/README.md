@@ -96,4 +96,4 @@ https://already-clean.goodfire.com/
 
 那么features还存在吗？还是说与神经元是看问题的两个不同角度？？？
 
-再有新问题：如何操作一个神经元？？？transformer里面的其他部件都有什么用？？
+再有新问题：如何操作一个神经元？？？transformer里面的其他部件都有什么用？？进入mlp之前都发生了什么？？
