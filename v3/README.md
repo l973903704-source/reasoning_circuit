@@ -30,3 +30,6 @@ https://already-clean.goodfire.com/
 原作者说过去的观测工具已经老了，那现在有什么新工具新指标？？？
 
 在研究一下电路要怎么发现
+
+
+attribution graphs 研究what neurons write to the residual stream and what they read from it
