@@ -15,7 +15,7 @@ https://transformer-circuits.pub/2025/attribution-graphs/methods.html
 
 https://transformer-circuits.pub/2021/framework/index.html#analyzing-a-two-layer-model
 
-https://already-clean.goodfire.com/
+https://already-clean.goodfire.com/  （这个理论似乎也没有强论据）
 
 现在来想一个新的实验方案，先看看其他人的方法，比如上面那个随笔里面，怎么发现一个neuron会在有“pr”或者表示pr的字符串甚至是含有pr的孟加拉语的时候激活，这里用的方法是什么？
 
