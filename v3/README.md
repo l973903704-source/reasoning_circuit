@@ -1,5 +1,6 @@
 
-这个实验是复现Claude的clt流程
+这个实验是复现Claude的clt流程 
+https://proceedings.iclr.cc/paper_files/paper/2026/file/c7b5a35ea98b62512a869c19ea7b03cb-Paper-Conference.pdf 这个很像
 
 #现在开始忘掉之前的内容。从头想过
 
